@@ -22,7 +22,7 @@
   "devDependencies": {
     "@biomejs/biome": "^1.9.4",
     "@changesets/cli": "^2.27.11",
-    "turbo": "^2.3.3",
+    "turbo": "^2.9.14",
     "typescript": "^5.7.2"
   }
 }
